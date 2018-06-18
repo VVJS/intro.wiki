@@ -19,4 +19,4 @@ If so, you are ready to begin!
 
 P.S. If you do not have a favourite code editor, I would strongly recommend [VS Code](https://code.visualstudio.com/) by Microsoft with the [Vetur](https://github.com/vuejs/vetur) extension.
 
-Now on to the [first step](https://github.com/VVJS/intro/wiki/1.-Single-file-components,-reactivity-and-rendering).
+Now on to the [first step](https://github.com/VVJS/intro/wiki/1.1-Single-file-components,-reactivity-and-rendering).
