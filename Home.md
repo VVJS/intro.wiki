@@ -4,7 +4,7 @@ npm install -g yarn
 ```
 And clone the repo and install the packages
 ```
-git clone --branch 1.1 git@github.com:VVJS/intro.git
+git clone --branch 1.1 https://github.com/VVJS/intro
 cd intro
 yarn
 ```
