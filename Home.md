@@ -1,6 +1,6 @@
 Make sure Node and NPM are installed, then install yarn. You might need to use sudo
 ```
-[sudo] npm install -g yarn
+sudo npm install -g yarn
 ```
 And clone the repo and install the packages
 ```
